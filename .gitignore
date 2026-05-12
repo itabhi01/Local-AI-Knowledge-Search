@@ -1,0 +1,14 @@
+# Local Environment
+venv/
+__pycache__/
+
+# Database & Local Docs (Don't upload personal files)
+my_vector_db/
+source_docs/
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
